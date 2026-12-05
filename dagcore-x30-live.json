@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:57:37.329Z",
+  "generatedAt": "2026-12-05T04:12:48.984Z",
   "hashrate": {
     "10m": {
       "value": 0,
@@ -22,7 +22,7 @@
       "overSeconds": 86400,
       "stale": false
     },
-    "dataReadThrough": "2026-12-04T22:57:10.246Z",
+    "dataReadThrough": "2026-12-05T04:12:22.448Z",
     "dataAgeSeconds": 27,
     "method": "Accepted shares \u00d7 the share difficulty assigned to each connection \u00d7 65,536, per second over the window: an estimate derived from shares, not a count of hashes."
   },
@@ -56,10 +56,10 @@
       "closesAt": "2026-12-04T22:00:17.799Z",
       "status": "paused",
       "waitingFor": null,
-      "inflowWei": "176616795170816000000000",
-      "feeWei": "1766167951708160000000",
+      "inflowWei": "762817819002624000000000",
+      "feeWei": "7628178190026240000000",
       "weightNum": "0",
-      "weightDen": "251533369825689599995058",
+      "weightDen": "1080589103530675199978184",
       "share": {
         "value": "0",
         "unit": "wei",
@@ -236,6 +236,6 @@
     }
   ],
   "pplns": null,
-  "_dashboardFetchedAt": "2026-12-04T22:57:37.411001Z",
+  "_dashboardFetchedAt": "2026-12-05T04:12:49.067093Z",
   "walletBalance": null
 }
