@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T05:19:58.046Z",
+  "generatedAt": "2026-12-09T19:12:38.129Z",
   "hashrate": {
     "10m": {
-      "value": 0,
+      "value": null,
       "unit": "H/s",
       "estimated": true,
       "overSeconds": 600,
-      "stale": false
+      "stale": true
     },
     "1h": {
-      "value": 0,
+      "value": null,
       "unit": "H/s",
       "estimated": true,
       "overSeconds": 3600,
-      "stale": false
+      "stale": true
     },
     "24h": {
       "value": 0,
@@ -22,8 +22,8 @@
       "overSeconds": 86400,
       "stale": false
     },
-    "dataReadThrough": "2026-12-09T05:19:49.301Z",
-    "dataAgeSeconds": 9,
+    "dataReadThrough": "2026-12-09T15:11:45.186Z",
+    "dataAgeSeconds": 14453,
     "method": "Accepted shares \u00d7 the share difficulty assigned to each connection \u00d7 65,536, per second over the window: an estimate derived from shares, not a count of hashes."
   },
   "shares": {
@@ -31,13 +31,13 @@
       "accepted": 0,
       "stale": 0,
       "overSeconds": 600,
-      "dataStale": false
+      "dataStale": true
     },
     "1h": {
       "accepted": 0,
       "stale": 0,
       "overSeconds": 3600,
-      "dataStale": false
+      "dataStale": true
     },
     "24h": {
       "accepted": 0,
@@ -52,24 +52,7 @@
   "balance": {
     "carriedWei": "0",
     "unsentWei": "0",
-    "openWindow": {
-      "closesAt": "2026-12-09T05:30:11.701Z",
-      "status": "accumulating",
-      "waitingFor": null,
-      "inflowWei": "35552451395538000000000",
-      "feeWei": "355524513955380000000",
-      "weightNum": "0",
-      "weightDen": "52240336744463999998917",
-      "share": {
-        "value": "0",
-        "unit": "wei",
-        "estimated": true
-      },
-      "wouldPay": {
-        "value": false,
-        "estimated": true
-      }
-    },
+    "openWindow": null,
     "paidTotalWei": "10043171550640882883533981",
     "payoutMinimumWei": "1000000000000000000"
   },
@@ -236,6 +219,6 @@
     }
   ],
   "pplns": null,
-  "_dashboardFetchedAt": "2026-12-09T05:19:58.151392Z",
+  "_dashboardFetchedAt": "2026-12-09T19:12:38.224453Z",
   "walletBalance": null
 }
