@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:19:42.805Z",
+  "generatedAt": "2026-12-22T23:24:22.451Z",
   "hashrate": {
     "10m": {
       "value": 0,
@@ -22,8 +22,8 @@
       "overSeconds": 86400,
       "stale": false
     },
-    "dataReadThrough": "2026-12-22T18:19:04.220Z",
-    "dataAgeSeconds": 39,
+    "dataReadThrough": "2026-12-22T23:23:58.274Z",
+    "dataAgeSeconds": 24,
     "method": "Accepted shares \u00d7 the share difficulty assigned to each connection \u00d7 65,536, per second over the window: an estimate derived from shares, not a count of hashes."
   },
   "shares": {
@@ -53,13 +53,13 @@
     "carriedWei": "0",
     "unsentWei": "0",
     "openWindow": {
-      "closesAt": "2026-12-22T19:00:29.474Z",
+      "closesAt": "2026-12-23T00:00:25.310Z",
       "status": "accumulating",
       "waitingFor": null,
-      "inflowWei": "61634987253840000000000",
-      "feeWei": "616349872538400000000",
+      "inflowWei": "69339360660570000000000",
+      "feeWei": "693393606605700000000",
       "weightNum": "0",
-      "weightDen": "86314879208843999997946",
+      "weightDen": "97211064455504999997600",
       "share": {
         "value": "0",
         "unit": "wei",
@@ -236,6 +236,6 @@
     }
   ],
   "pplns": null,
-  "_dashboardFetchedAt": "2026-12-22T18:19:42.916116Z",
+  "_dashboardFetchedAt": "2026-12-22T23:24:22.541244Z",
   "walletBalance": null
 }
